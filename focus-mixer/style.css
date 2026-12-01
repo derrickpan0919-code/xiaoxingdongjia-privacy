@@ -1,0 +1,11 @@
+:root {
+    color-scheme: dark;
+    color: #f9f5e9;
+    background: #17272a;
+    font: 1rem/1.65 system-ui, sans-serif;
+}
+main { max-width: 42rem; margin-inline: auto; padding: 2rem 1.25rem 3rem; }
+h1, h2, h3 { line-height: 1.2; }
+section { margin-block: 2.5rem; border-top: 1px solid #718584; padding-top: 1rem; }
+a { color: #a7e4eb; text-underline-offset: .15em; }
+a:focus-visible { outline: 2px solid #facc9c; outline-offset: .25rem; }
